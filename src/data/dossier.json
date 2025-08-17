@@ -1,0 +1,55 @@
+[
+  {
+    "patient_id": 1000,
+    "antecedents": [
+      "Asthme",
+      "Hypertension"
+    ],
+    "allergies": [
+      "Pollen",
+      "Pistaches"
+    ],
+    "traitements_en_cours": [
+      "Inhalateur pour asthme",
+      "Médicaments pour hypertension"
+    ],
+    "historique_médical": [
+      {
+        "date": "2025-01-15",
+        "consultation": "Consultation générale chez le médecin traitant",
+        "resultat": "Examen normal, suivi recommandé pour hypertension"
+      },
+      {
+        "date": "2025-06-10",
+        "consultation": "Consultation spécialisée chez un pneumologue",
+        "resultat": "Suivi de l’asthme et ajustement du traitement"
+      }
+    ]
+  },
+  {
+    "patient_id": 1001,
+    "antecedents": [
+      "Diabète de type 2",
+      "Hypertension"
+    ],
+    "allergies": [
+      "Acide acétylsalicylique"
+    ],
+    "traitements_en_cours": [
+      "Insuline",
+      "Médicaments pour hypertension"
+    ],
+    "historique_médical": [
+      {
+        "date": "2025-03-10",
+        "consultation": "Consultation chez le diabétologue",
+        "resultat": "Suivi du diabète avec ajustement de la médication"
+      },
+      {
+        "date": "2025-07-22",
+        "consultation": "Consultation chez un cardiologue",
+        "resultat": "Suivi de l’hypertension et contrôle de la fonction cardiaque"
+      }
+    ]
+  }
+]

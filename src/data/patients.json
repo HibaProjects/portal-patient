@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1000,
+    "nom": "Fatima Zahra Malouk",
+    "date_naissance": "1995-08-10",
+    "sexe": "Féminin",
+    "adresse": "456 Rue des Roses, Marrakech, Maroc",
+    "telephone": "+212456254229",
+    "email": "fatimaMalouk@gmail.com"
+  },
+  {
+    "id": 1001,
+    "nom": "Ali EL Alaoui",
+    "date_naissance": "2000-02-03",
+    "sexe": "Masculin",
+    "adresse": "Hay Hassani El Baraka GH2 Imm 20 n 4, Casablanca, Maroc",
+    "telephone": "+212612245933",
+    "email": "alielalaoui@gmail.com"
+  }
+]

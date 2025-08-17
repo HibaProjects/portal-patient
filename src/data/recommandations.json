@@ -1,0 +1,22 @@
+[
+  {
+    "categorie": "Sommeil",
+    "conseil": "Essayez de dormir 7 à 8 heures par nuit pour maintenir un bon équilibre énergétique."
+  },
+  {
+    "categorie": "Nutrition",
+    "conseil": "Consommez au moins 5 portions de fruits et légumes par jour pour améliorer votre santé."
+  },
+  {
+    "categorie": "Activité physique",
+    "conseil": "Faites 30 minutes de marche ou d'exercice modéré tous les jours pour maintenir votre forme."
+  },
+  {
+    "categorie": "Hydratation",
+    "conseil": "Buvez au moins 1,5 L d'eau par jour pour rester bien hydraté et favoriser le bon fonctionnement des organes."
+  },
+  {
+    "categorie": "Stress",
+    "conseil": "Pratiquez des techniques de relaxation comme la méditation ou la respiration profonde pour réduire le stress."
+  }
+]
